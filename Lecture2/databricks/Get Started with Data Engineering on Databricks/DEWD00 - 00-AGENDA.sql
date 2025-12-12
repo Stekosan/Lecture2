@@ -1,0 +1,40 @@
+-- Databricks notebook source
+-- MAGIC %md
+-- MAGIC # Databricksでのデータエンジニアリング入門
+-- MAGIC
+-- MAGIC このコースでは、 **Databricks Data Intelligence Platform** で基本的なデータエンジニアリングワークフローを実行するために必要な基本的なスキルを紹介します。 ワークスペースを探索し、カタログ、スキーマ、ボリューム、テーブル、コンピューティング クラスター、ノートブックなどの主要なオブジェクトを操作する方法を学習します。
+-- MAGIC
+-- MAGIC 以下をカバーするステップバイステップのワークフローに従います:
+-- MAGIC
+-- MAGIC - Delta Lake テーブルの作成と管理
+-- MAGIC - Delta Lake へのデータの取り込み
+-- MAGIC -  **medallion architecture** を使用したデータ変換
+-- MAGIC - データパイプラインのオーケストレーションを使用して **Databricks Workflows**
+-- MAGIC
+-- MAGIC このコースの最後には、学習した内容を実際の Databricks Workspace 環境で適用できる包括的なラボ演習 (**Databricks Labs** サブスクリプション) で終了します。
+-- MAGIC
+-- MAGIC
+-- MAGIC ---
+-- MAGIC ### 前提条件
+-- MAGIC このコンテンツは、以下のスキル/知識/能力を持つ参加者向けに開発されています:
+-- MAGIC - データエンジニアリングの原則とトピック( `data collection`, `extraction`, `ingestion`, `transformation`)などの基本的な理解。 
+-- MAGIC
+-- MAGIC
+-- MAGIC ---
+-- MAGIC
+-- MAGIC ## コースアジェンダ
+-- MAGIC 次のモジュールは、Databricks Academy の **Data Engineer Learning Path** の一部です。
+-- MAGIC
+-- MAGIC | # | モジュール名 | レッスン名 |
+-- MAGIC |---|-------------|-------------|
+-- MAGIC | 1 | [Databricks 概要]($./M1 - Databricks Overview) |  [01 - Databricks Workspace ウォークスルー]($./M1 - Databricks Overview/01 - Databricks Workspace Walkthrough) <br>  |
+-- MAGIC | 2 | [データエンジニアリングにDatabricksを使用する]($./M2 - Using Databricks for Data Engineering) | [01-Creating and Working with a Delta Table]($./M2 - Using Databricks for Data Engineering/DEWD00 - 01-Creating and Working with a Delta Table) <br> [02-デルタレイクへのデータ取り込み]($./M2 - Using Databricks for Data Engineering/DEWD00 - 02-Ingesting Data into Delta Lake) <br> [03-メダリオンアーキテクチャを使用したデータの変換]($./M2 - Using Databricks for Data Engineering/DEWD00 - 03-Transforming Data Using the Medallion Architecture) <br> [04-シンプルなDatabricksジョブの作成]($./M2 - Using Databricks for Data Engineering/DEWD00 - 04-Creating a Simple Databricks Job) <br> [04A-LakeFlow タスク 1 - セットアップ - ブロンズ]($./M2 - Using Databricks for Data Engineering/DEWD00 - 04A-Task 1 - Setup - Bronze) <br> [04B-LakeFlow Task 2 - シルバー - ゴールド]($./M2 - Using Databricks for Data Engineering/DEWD00 - 04B-Task 2 - Silver - Gold) <br> [05L - Delta テーブル ラボの取り込みと操作]($./M2 - Using Databricks for Data Engineering/DEWD00 - 05L - Ingest and Manipulate a Delta Table Lab)  |
+-- MAGIC
+-- MAGIC
+-- MAGIC ---
+-- MAGIC
+-- MAGIC ## 必要条件
+-- MAGIC
+-- MAGIC レッスンを開始する前に、次の要件を確認してください:
+-- MAGIC
+-- MAGIC - Databricks Runtime のバージョン: **`17.3.x-scala2.13`** を使用して、すべてのデモとラボのノートブックを実行してください。
